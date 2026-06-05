@@ -1,0 +1,219 @@
+
+
+.header
+{
+  display: flex;
+  gap: 30px;
+  padding-left: 70px;
+  padding-right: 70px;
+  height: 400px;
+  background-color: rgb(245, 222, 244);
+}
+.lefh{
+  text-align: left;
+ padding-left: 50px;
+ padding-top: 70px;
+  align-items: center;
+  justify-content: center;
+}
+
+.lefh p {  font-size: 10px;}
+
+.bt1
+{
+  width: 80px;
+    background-color: rgb(205, 144, 203);
+color: white;
+padding: 5px;
+border-radius: 4px;
+text-align: center;
+margin-top: 30px;
+}
+
+.feat
+{
+  text-align: center;
+  height: 100px;
+
+}
+.feat p
+{  font-size: 10px;}
+
+.toprow
+{
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+}
+
+.top-right {
+   text-align: center;
+  width:250px ;
+  height: 265px;
+  border-radius: 120px 120px 0px 0px;
+  background-color: rgb(236, 213, 137);
+  }
+
+.top-mid
+ { 
+   text-align: center;
+  width:250px ;
+  height: 265px;
+  border-radius: 120px 120px 0px 0px;
+background-color: rgb(162, 234, 234);
+}
+
+.top-left 
+{
+     text-align: center;
+  width:250px ;
+  height: 265px;
+  border-radius: 120px 120px 0px 0px;
+  background-color: rgb(144, 211, 134);
+  }
+
+.midrow
+{
+  display: flex;
+  margin: 80px;
+  gap: 30px;
+  justify-content: center;
+  background-color: rgb(235, 215, 215);
+  padding-top: 20px;
+  padding-bottom:20px ;
+}
+
+.robo
+{
+
+  display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.bok
+{
+  display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.css
+{
+  display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.sing
+{
+  background-color: rgb(194, 217, 236);
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  padding-bottom: 50px;
+  padding-top: 50px;
+}
+
+.divoff
+{
+  display: flex;
+}
+
+.col
+{
+  color: rgb(255, 9, 9);
+}
+
+.sig-bt
+{
+  width: 80px;
+    background-color: rgb(255, 9, 9);
+color: white;
+padding: 5px;
+border-radius: 4px;
+text-align: center;
+margin-top: 30px;
+
+}
+.slef{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+}
+.slef p
+{
+font-size: 10px;
+}
+
+.insta
+{
+  text-align: center;
+}
+
+.insta p
+{
+  font-size: 10px;
+}
+.pic4
+{
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.flow-bn
+{ 
+  margin: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+padding: 30px;
+background-image: url( "bg flo.jpg" );
+background-size: cover;
+height: 270px;
+}
+
+.flow-bn h2{
+  margin-bottom: 0px;
+}
+
+.flow-bn p 
+{
+  margin: 20px;
+  font-size: 10px;
+}
+
+
+.sea
+{
+  display: flex;
+  gap: 10px;
+}
+
+.entry
+{
+width: 290px;
+border: none;
+padding: 10px;
+border-radius: 8px;
+}
+
+.btn-sig
+{
+width: 65px;
+padding: 5px;
+padding-top: 9px;
+height: 10;
+border-radius: 5px;
+background-color: rgb(30, 140, 213);
+text-align: center;
+margin-bottom: 1px;
+
+}
